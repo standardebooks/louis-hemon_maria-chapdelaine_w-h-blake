@@ -63,7 +63,7 @@
 		<link href="https://github.com/standardebooks/louis-hemon_maria-chapdelaine_w-h-blake" refines="#vcs-repository" rel="schema:codeRepository"/>
 		<dc:creator id="author">Louis Hémon</dc:creator>
 		<meta property="file-as" refines="#author">Hémon, Louis</meta>
-		<link href="https://en.wikipedia.org/wiki/Louis_Hémon" refines="#author" rel="schema:sameAs"/>
+		<link href="https://en.wikipedia.org/wiki/Louis_H%C3%A9mon" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n83214312.html" refines="#author" rel="schema:sameAs"/>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
 		<dc:contributor id="translator">W. H. Blake</dc:contributor>
